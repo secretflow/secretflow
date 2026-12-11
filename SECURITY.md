@@ -9,9 +9,7 @@ If you believe you have found a security vulnerability in any SecretFlow reposit
 
 Instead, please report them to the ANT GROUP SECURITY Response Center at [https://security.alipay.com/](https://security.alipay.com/).
 
-If you prefer to submit without logging in, send email to [antsrc@alipay.com](mailto:antsrc@alipay.com).
-
-You should receive a response within 48 hours. If for some reason you do not, please follow up via email to ensure we received your original message.
+You should receive a response within 48 hours.
 Additional information can be found at [https://security.alipay.com/](https://security.alipay.com/).
 
 Please include the requested information listed below (as much as you can provide) to help us better understand the nature and scope of the possible issue:
